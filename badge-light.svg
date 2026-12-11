@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="264" viewBox="0 0 840 264" role="img" aria-label="Anthony Kot — Index of Public Works (anthonykot.github.io)">
+  <rect x="1" y="1" width="838" height="262" rx="12" fill="#F4F3EE" stroke="#141413" stroke-width="1.5"/>
+  <rect x="28" y="20" width="784" height="2" fill="#141413"/>
+
+  <!-- Masthead Meta -->
+  <text x="28" y="38" fill="#52514D" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1.2">INDEX — PUBLIC WORKS</text>
+  <text x="420" y="38" text-anchor="middle" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.1">PRODUCT ENGINEER &amp; INDEPENDENT MAKER</text>
+  <text x="812" y="38" text-anchor="end" fill="#52514D" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="600" letter-spacing="1">@ANTHONYKOT</text>
+
+  <!-- Title & Pill -->
+  <text x="28" y="72" fill="#0E0E0D" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" letter-spacing="-0.8">ANTHONY KOT</text>
+  <text x="28" y="92" fill="#52514D" font-family="Georgia,'Times New Roman',serif" font-size="13.5">Software, interactive technical monographs, and verifiable web systems across Python, TypeScript, Java &amp; Go.</text>
+
+  <rect x="634" y="51" width="178" height="26" rx="13" fill="#E7E4DA" stroke="#D2CEC2" stroke-width="1"/>
+  <text x="723" y="68" text-anchor="middle" fill="#0E0E0D" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="700">32 Live Works · 91 Repos</text>
+
+  <line x1="28" y1="108" x2="812" y2="108" stroke="#D8D4C8" stroke-width="1"/>
+  <line x1="420" y1="118" x2="420" y2="204" stroke="#D8D4C8" stroke-width="1"/>
+
+  <!-- Left Column (01 - 03) -->
+  <text x="28" y="132" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">01</text>
+  <text x="52" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5"><tspan fill="#0E0E0D" font-weight="700">Going Concern</tspan><tspan fill="#52514D"> — Small-business survival guide</tspan></text>
+  <text x="404" y="132" text-anchor="end" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700">LIVE ↗</text>
+
+  <text x="28" y="162" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">02</text>
+  <text x="52" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5"><tspan fill="#0E0E0D" font-weight="700">The Move After the Advice</tspan><tspan fill="#52514D"> — Verified chess book</tspan></text>
+  <text x="404" y="162" text-anchor="end" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700">LIVE ↗</text>
+
+  <text x="28" y="192" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">03</text>
+  <text x="52" y="192" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5"><tspan fill="#0E0E0D" font-weight="700">No Such Form</tspan><tspan fill="#52514D"> — Fermat’s Last Theorem proof</tspan></text>
+  <text x="404" y="192" text-anchor="end" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700">LIVE ↗</text>
+
+  <!-- Right Column (04 - 06) -->
+  <text x="436" y="132" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">04</text>
+  <text x="460" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5"><tspan fill="#0E0E0D" font-weight="700">LLM-Intensive CLI Tools</tspan><tspan fill="#52514D"> — Agent runtime notes</tspan></text>
+  <text x="812" y="132" text-anchor="end" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700">LIVE ↗</text>
+
+  <text x="436" y="162" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">05</text>
+  <text x="460" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5"><tspan fill="#0E0E0D" font-weight="700">From Pilot to Handover</tspan><tspan fill="#52514D"> — API failure drills</tspan></text>
+  <text x="812" y="162" text-anchor="end" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700">LIVE ↗</text>
+
+  <text x="436" y="192" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700">06</text>
+  <text x="460" y="192" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5"><tspan fill="#0E0E0D" font-weight="700">Blame: Git Archaeology</tspan><tspan fill="#52514D"> — Forensic repo digs</tspan></text>
+  <text x="812" y="192" text-anchor="end" fill="#CE2626" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" font-weight="700">LIVE ↗</text>
+
+  <line x1="28" y1="214" x2="812" y2="214" stroke="#D8D4C8" stroke-width="1"/>
+
+  <!-- Footer CTA -->
+  <text x="28" y="241" fill="#0E0E0D" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" font-weight="700">Full Index &amp; All 32 Live Works → anthonykot.github.io</text>
+
+  <rect x="668" y="224" width="144" height="26" rx="13" fill="#141413"/>
+  <text x="740" y="241" text-anchor="middle" fill="#F4F3EE" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="0.4">OPEN PORTFOLIO ↗</text>
+</svg>
